@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://porfolio-rencard.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-porfolio--rencard.vercel.app-111827?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/devrikira"><img src="https://img.shields.io/badge/LinkedIn-devrikira-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://porfolio-mu-blond.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-porfolio--rencard.vercel.app-111827?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/alejandro-ricardo-ram%C3%ADrez-b207a83ba"><img src="https://img.shields.io/badge/LinkedIn-devrikira-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://dev.to/ricardodeveloper"><img src="https://img.shields.io/badge/dev.to-ricardodeveloper-0A0A0A?style=for-the-badge&logo=devdotto" alt="dev.to" /></a>
 </p>
 
