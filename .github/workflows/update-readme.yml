@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: 22
       - name: Tests
-        run: node --test scripts/
+        run: node --test scripts/*.test.mjs
       - name: Actualizar secciones automáticas
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
