@@ -54,10 +54,10 @@ Se actualiza sola cada día con mis repositorios públicos con cambios más reci
 <!-- REPOS:START -->
 | Repositorio | Descripción | Lenguaje | Demo | Último cambio |
 |---|---|---|---|---|
+| [**economic**](https://github.com/aleRiki/economic) | — | TypeScript | [Ver](https://economic-two.vercel.app) | 2026-12-30 |
+| [**backed_economic**](https://github.com/aleRiki/backed_economic) | — | TypeScript | — | 2026-12-30 |
 | [**Starfrontend**](https://github.com/aleRiki/Starfrontend) | Web de StarboardSilver: ventas, ganancia y caja de locales gastronómicos | TypeScript | [Ver](https://starboardsilver.vercel.app) | 2026-12-30 |
-| [**backed_economic**](https://github.com/aleRiki/backed_economic) | — | TypeScript | — | 2026-12-28 |
 | [**apkFince**](https://github.com/aleRiki/apkFince) | App móvil de finanzas familiares (Expo + React Native) | TypeScript | — | 2026-12-28 |
-| [**economic**](https://github.com/aleRiki/economic) | — | TypeScript | [Ver](https://economic-two.vercel.app) | 2026-12-28 |
 | [**certificate**](https://github.com/aleRiki/certificate) | — | JavaScript | [Ver](https://certificate-omega-gold.vercel.app) | 2026-06-07 |
 | [**ai-ops-hub**](https://github.com/aleRiki/ai-ops-hub) | Hub de operaciones con IA | TypeScript | — | 2026-04-30 |
 <!-- REPOS:END -->
